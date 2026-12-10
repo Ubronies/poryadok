@@ -8,7 +8,7 @@
       "displayName": "Порядок",
       "source": "./",
       "description": "Порядок в проектах Claude Code: одна папка проектов, общая память, НАЧНИ-ЗДЕСЬ.md в каждом проекте, git и приватный бэкап на GitHub, проверка секретов.",
-      "version": "1.0.0",
+      "version": "1.1.0",
       "license": "MIT",
       "category": "productivity"
     }

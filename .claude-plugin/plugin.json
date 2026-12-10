@@ -2,7 +2,7 @@
   "name": "poryadok",
   "displayName": "Порядок",
   "description": "Порядок в проектах Claude Code: одна папка проектов, общая память, НАЧНИ-ЗДЕСЬ.md в каждом проекте, git и приватный бэкап на GitHub, проверка секретов.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": { "name": "Ubronies", "url": "https://github.com/Ubronies" },
   "homepage": "https://github.com/Ubronies/poryadok",
   "repository": "https://github.com/Ubronies/poryadok",
