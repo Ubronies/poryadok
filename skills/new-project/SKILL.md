@@ -32,6 +32,7 @@ description: Завести новый проект по правилам «По
 - `CLAUDE.md` и `НАЧНИ-ЗДЕСЬ.md` из шаблонов. Пустые места заполни из ответов; чего не знаешь — оставь пункт с пометкой «уточнить», не выдумывай. Дата в «Состоянии» — сегодняшняя.
 - Код уже есть — заполни «Состав», «Где живёт», «Состояние» по чтению кода, README и `git log`.
 - `notes/` с `.gitkeep`.
+- Проект собирается под Linux (сервер, бот) — положи `templates/build-linux-wsl.sh` в `tools/` (стек не Rust — поправь две команды сборки внизу) и добавь в `.gitattributes` строку `*.sh text eol=lf` (иначе git на Windows отдаст скрипт с CRLF и bash на нём упадёт), а в README — раздел «Сборка»: Windows — `cargo build --release` здесь, Linux — `wsl -e bash tools/build-linux-wsl.sh`, релиз — `gh release create`, Actions сейчас не используем. Если в `.github/workflows` что-то есть — не удаляй.
 
 ## 4. Git
 
