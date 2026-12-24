@@ -88,7 +88,7 @@ macOS или Linux — WSL не нужен: запиши, что Linux соби�
 | `rust-best-practices` | код на Rust | есть проекты на Rust | скилл `rust-best-practices` из `apollographql/skills` |
 | `slint` | окна на Slint | есть проекты на Slint | плагин `slint@slint` из `slint-ui/ai-plugins` |
 | `cloudflare` | DNS, Workers и другое | пользуется Cloudflare | плагин `cloudflare@cloudflare` из `cloudflare/skills` |
-| `graphify` | карта связей большого проекта | по желанию | `uv tool install graphifyy`, затем `graphify install` (нужны Python и uv) |
+| `graphify` | карта кода: что заденет правка | есть проекты больше 20 тысяч строк | `uv tool install graphifyy`, затем `graphify install` (нужны Python и uv) |
 | `afk`, `upskill` | работа без владельца; что автоматизировать | по желанию | скиллы `afk` и `upskill` из `jakubkrehel/skills` |
 
 Плагин ставится двумя командами, отдельный скилл — одной (нужен Node.js):

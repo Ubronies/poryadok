@@ -120,7 +120,7 @@ Temp: 2 папки старше 30 дней.
 | Rust | [rust-best-practices](https://github.com/apollographql/skills) |
 | Окна на Slint | [slint](https://github.com/slint-ui/ai-plugins) |
 | Cloudflare | [cloudflare](https://github.com/cloudflare/skills) |
-| Как устроен большой проект | [graphify](https://github.com/safishamsi/graphify) |
+| Что заденет правка в большом проекте | [graphify](https://github.com/safishamsi/graphify) |
 | Работа, пока вас нет; что автоматизировать | [afk и upskill](https://github.com/jakubkrehel/skills) |
 
 Шпаргалка на две страницы: [skills-cheatsheet.pdf](docs/skills-cheatsheet.pdf).
