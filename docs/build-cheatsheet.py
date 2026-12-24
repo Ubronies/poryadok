@@ -15,6 +15,7 @@ MUST = [
 ASK = [
  ("Завести новый проект", "/poryadok:new-project имя"),
  ("Узнать, всё ли сохранено в git", "/poryadok:checkup все"),
+ ("Освободить место на диске", "/poryadok:clean-cache"),
  ("Найти причину ошибки", "/superpowers:systematic-debugging"),
  ("Проверить весь проект", "/ponytail:ponytail-audit"),
  ("Оценить, как выглядит окно", "/impeccable critique"),
@@ -28,6 +29,7 @@ S = [
   ("/poryadok:setup", "настроить компьютер"),
   ("/poryadok:new-project имя", "завести проект"),
   ("/poryadok:checkup все", "что не сохранено"),
+  ("/poryadok:clean-cache", "убрать кэш сборок"),
   ("/graphify", "карта связей проекта"),
  ]),
  ("Код", [
