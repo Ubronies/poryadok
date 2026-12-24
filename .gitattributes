@@ -1,2 +1,3 @@
 # .sh запускаются в WSL/Linux — с CRLF bash падает на $'\r'
 *.sh text eol=lf
+*.pdf binary
