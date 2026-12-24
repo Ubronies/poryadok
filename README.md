@@ -9,7 +9,7 @@
 - рабочий код не уедет в личный GitHub, проекты переносятся копированием и проверкой, а не вслепую;
 - черновики и пробы живут в `Temp`, без git и документов. Дорос черновик — говоришь «давай сделаем проектом» (или Claude сам предложит), и он переносится в `Projects` и оформляется по правилам;
 - сборки и релизы локально, без GitHub Actions: программы под Windows собираются на самой машине, под Linux — в WSL (скрипт `tools/build-linux-wsl.sh`, сначала тесты), релиз — `gh release create` с готовыми файлами. Ничего не ждёшь в очереди CI и не платишь за минуты Actions. `setup` проверит, что из этого на машине уже есть, и предложит доставить остальное.
-- три обязательных скилла: [ponytail](https://github.com/DietrichGebert/ponytail) для кода, [impeccable](https://github.com/pbakaus/impeccable) для интерфейсов и [apple-design Эмиля Ковальски](https://github.com/emilkowalski/skills) для анимаций. `setup` покажет, каких не хватает, и поставит после вашего «да». Без них всё остальное тоже работает.
+- свой скилл на каждый случай: [ponytail](https://github.com/DietrichGebert/ponytail) для кода, [impeccable](https://github.com/pbakaus/impeccable) для интерфейсов, [apple-design Эмиля Ковальски](https://github.com/emilkowalski/skills) для анимаций, [superpowers](https://github.com/obra/superpowers) для поиска ошибок и планов, а для Rust, Slint, Cloudflare и русских текстов — свои. `setup` покажет, каких не хватает, и поставит нужные после вашего «да». Без них всё остальное тоже работает.
 
 ## Установка
 

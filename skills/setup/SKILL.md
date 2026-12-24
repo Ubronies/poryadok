@@ -74,23 +74,31 @@ macOS или Linux — WSL не нужен: запиши, что Linux соби�
 
 ## 6. Обязательные скиллы
 
-Правила требуют три скилла. Проверь, что уже стоит (`claude plugin list` и папка `~/.claude/skills/`), и покажи владельцу таблицу: скилл → зачем → стоит или нет. Недостающие ставь только после «да»: это чужой код, он работает с правами Claude Code.
+Правила называют скилл для каждого случая. Проверь, что уже стоит (`claude plugin list` и папка `~/.claude/skills/`), и покажи владельцу таблицу: скилл → зачем → стоит или нет. Первые четыре предлагай всем, остальные — только если они подходят его проектам. Ставь после «да»: это чужой код, он работает с правами Claude Code.
 
-| Скилл | Зачем | Установка |
-|---|---|---|
-| `ponytail` | код без лишнего | `claude plugin marketplace add DietrichGebert/ponytail`, затем `claude plugin install ponytail@ponytail` |
-| `impeccable` | дизайн интерфейсов | `claude plugin marketplace add pbakaus/impeccable`, затем `claude plugin install impeccable@impeccable` |
-| `emil-apple-design` | анимации и отклик | один файл, см. ниже |
+| Скилл | Зачем | Кому | Установка |
+|---|---|---|---|
+| `ponytail` | код без лишнего | всем | плагин `ponytail@ponytail` из `DietrichGebert/ponytail` |
+| `superpowers` | поиск причин ошибок, планы, проверка перед «готово» | всем | плагин `superpowers@superpowers-marketplace` из `obra/superpowers-marketplace` |
+| `impeccable` | дизайн интерфейсов | всем | плагин `impeccable@impeccable` из `pbakaus/impeccable` |
+| `apple-design` | анимации и отклик | всем | скилл `apple-design` из `emilkowalski/skills` |
+| `humanizer-ru` | живые русские тексты | пишет по-русски | плагин `humanizer-ru@ilyautov-plugins` из `ilyautov/humanizer-ru` |
+| `rust-best-practices` | код на Rust | есть проекты на Rust | скилл `rust-best-practices` из `apollographql/skills` |
+| `slint` | окна на Slint | есть проекты на Slint | плагин `slint@slint` из `slint-ui/ai-plugins` |
+| `cloudflare` | DNS, Workers и другое | пользуется Cloudflare | плагин `cloudflare@cloudflare` из `cloudflare/skills` |
+| `graphify` | карта связей большого проекта | по желанию | `uv tool install graphifyy`, затем `graphify install` (нужны Python и uv) |
+| `afk`, `upskill` | работа без владельца; что автоматизировать | по желанию | скиллы `afk` и `upskill` из `jakubkrehel/skills` |
 
-До «да» предупреди: у `ponytail` и `impeccable` есть хуки, они запускаются сами во всех проектах. `impeccable` ещё скачивает свою программу (около 30 МБ в `~/.impeccable`) и может слать анонимную статистику; отключить — `npx impeccable telemetry off`.
-
-`emil-apple-design` — это скилл `apple-design` из `emilkowalski/skills`. Ставится под своим именем, потому что `apple-design` часто уже занят другим скиллом (Git Bash, macOS, Linux):
+Плагин ставится двумя командами, отдельный скилл — одной (нужен Node.js):
 
 ```bash
-d=~/.claude/skills/emil-apple-design; mkdir -p "$d"
-curl -fsSL https://raw.githubusercontent.com/emilkowalski/skills/main/skills/apple-design/SKILL.md | sed '2s/^name: apple-design/name: emil-apple-design/' > "$d/SKILL.md"
-head -2 "$d/SKILL.md"   # вторая строка должна быть: name: emil-apple-design
+claude plugin marketplace add <репозиторий> && claude plugin install <плагин>
+npx skills add <репозиторий> --skill <имя> -g -a claude-code -y
 ```
+
+До «да» предупреди: у `ponytail`, `superpowers` и `impeccable` есть хуки, они запускаются сами во всех проектах. `impeccable` ещё скачивает свою программу (около 30 МБ в `~/.impeccable`) и может слать анонимную статистику; отключить — `npx impeccable telemetry off`.
+
+`apple-design` нужен именно от Эмиля Ковальски. Под этим именем бывает и другой скилл — справочник Apple HIG. Папка `~/.claude/skills/apple-design` уже есть, а в описании нет «fluid, physical motion» — спроси владельца, заменить ли; прежнюю папку не удаляй, а перенеси в `<КОРЕНЬ>/Temp`. Осталась папка `emil-apple-design` от версии 1.3.0 — это тот же скилл: переименуй её в `apple-design` и поправь `name:` в `SKILL.md`.
 
 Владелец отказался от скилла — ничего не ставь, правило это учитывает.
 
